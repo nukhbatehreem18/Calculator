@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatpr · Dark</title>
+  <!-- external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator" id="calcApp">
+    <input type="text" id="display" placeholder="0" readonly>
+
+    <!-- row 1 -->
+    <div>
+      <button class="clear" data-action="clear">AC</button>
+      <button class="del" data-action="delete">DEL</button>
+      <button class="percent" data-action="percent">%</button>
+      <button class="operator" data-action="operator">/</button>
+    </div>
+
+    <!-- row 2 -->
+    <div>
+      <button data-action="number">7</button>
+      <button data-action="number">8</button>
+      <button data-action="number">9</button>
+      <button class="operator" data-action="operator">*</button>
+    </div>
+
+    <!-- row 3 -->
+    <div>
+      <button data-action="number">4</button>
+      <button data-action="number">5</button>
+      <button data-action="number">6</button>
+      <button class="operator" data-action="operator">-</button>
+    </div>
+
+    <!-- row 4 -->
+    <div>
+      <button data-action="number">1</button>
+      <button data-action="number">2</button>
+      <button data-action="number">3</button>
+      <button class="operator" data-action="operator">+</button>
+    </div>
+
+    <!-- row 5 -->
+    <div>
+      <button class="double-zero" data-action="number">00</button>
+      <button class="zero" data-action="number">0</button>
+      <button class="dot" data-action="number">.</button>
+      <button class="equals" data-action="equals">=</button>
+    </div>
+  </div>
+
+  <!-- external JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
